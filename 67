@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Free Game Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎮 Free Game Hub</h1>
+
+<input type="text" id="search" placeholder="Search games..." onkeyup="searchGames()">
+
+<div id="gameContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
